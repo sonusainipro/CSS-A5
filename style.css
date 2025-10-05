@@ -1,0 +1,186 @@
+body {
+    margin: 0;
+    background-color: yellow;
+   display: flex; 
+   justify-content: center;
+   align-items: center;
+}
+#main h1 {
+    text-align: center;
+}
+#main a {
+  font-size: 32px;
+  display: flex;
+  justify-content: center;
+  
+}
+#main2 a {
+  font-size: 25px;
+  margin-left: 60px;
+  color: red;
+}
+
+li div {
+      display: inline-block; 
+      width: 100px;
+      height: 100px;
+      margin: 30px;
+      
+ }
+ .one {
+    background-color: gray;
+    animation: animate 2s infinite alternate ease-in-out ; 
+ }
+ @keyframes animate {
+   from {
+    transform: skew(30deg);
+   }
+   To {
+    transform: skew(-30deg);
+   }
+ }
+ .two {
+    background-color: red;
+    animation: animate1 2s infinite alternate ease-in-out ; 
+ }
+ @keyframes animate1 {
+   from {
+    transform: skewY(30deg);
+   }
+   To {
+    transform: skewY(-30deg);
+   }
+ }
+.three {
+  background-color: blue;
+    animation: animate2 2s  infinite ; 
+ }
+ @keyframes animate2 {
+  100% {
+    transform: rotate(360deg);
+  }
+ }
+.four {
+    background-color: blueviolet;
+    animation: animate3 2s ease-in-out infinite alternate; 
+ }
+ @keyframes animate3 {
+   100% {
+    transform: scaleY(0.5);
+   }
+ }
+ .five {
+    background-color: maroon;
+    animation: animate4 2s ease-in-out infinite alternate; 
+ }
+ @keyframes animate4 {
+   100% {
+    transform: scaleX(0.5);
+   }
+ }
+ .six {
+    background-color: green;
+    animation: animate5 2s ease-in-out infinite alternate; 
+ }
+ @keyframes animate5 {
+   100% {
+    transform: rotate(90deg);
+   }
+ }
+ #main2 div {
+  margin: 5px;
+ }
+ .box1 {
+   width: 100px;
+  height: 100px;
+  background-color: green;
+  color: green;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: width 2s ease;
+ }
+ .box1:hover {
+     background-color: rgb(57, 6, 183);
+     color: black;
+     font-size: 32px;
+     width: 250px;
+ }
+ .box2 {
+   width: 100px;
+  height: 100px;
+  background-color: green;
+  display: flex;
+   transition: width 2s ease;
+ }
+ .box2:hover {
+     background-color: rgb(8, 138, 238);
+     width: 250px;
+      height: 250px;
+       
+ }
+ .box3 {
+   width: 100px;
+  height: 100px;
+  background-color: green;
+  display: flex;
+  transition: width 2s ease;
+ }
+ .box3:hover {
+     background-color: rgb(249, 5, 212);
+     width: 250px;
+ }
+ .box4 {
+   width: 100px;
+  height: 100px;
+  background-color: green;
+  display: flex;
+  transition: width 2s ease 3s;
+ }
+ .box4:hover {
+     background-color: rgb(69, 239, 60);
+     width: 250px;
+ }
+ .box5 {
+   width: 100px;
+  height: 100px;
+  background-color: green;
+  display: flex;
+  transition: width 2s ease 3s;
+ }
+ .box5:hover {
+     background-color: green;
+     width: 250px;
+ }
+ .box6 {
+   width: 100px;
+  height: 100px;
+  background-color: green;
+  display: flex;
+  transition: width 2s ease;
+ }
+ .box6:hover {
+     background-color: rgb(225, 8, 8);
+     width: 250px;
+ }
+ .box7 {
+   width: 100px;
+  height: 100px;
+  background-color: green;
+  color: green;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: width 2s ease;
+ }
+ .box7:hover {
+     background-color: black;
+     width: 250px;
+     color: red;
+     font-size: 20px;
+ }
+ 
+ 
+ 
+ 
+
